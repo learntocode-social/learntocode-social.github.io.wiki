@@ -14,7 +14,7 @@ Coursera: https://www.coursera.org/
 
 ## HTML & CSS  
 
-MDN CSS Reference: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference
-Learn CSS Layout: http://learnlayout.com/
-Effeckt.css: https://h5bp.github.io/Effeckt.css/
-Loaders.css: http://connoratherton.com/loaders
+MDN CSS Reference: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference  
+Learn CSS Layout: http://learnlayout.com/  
+Effeckt.css: https://h5bp.github.io/Effeckt.css/  
+Loaders.css: http://connoratherton.com/loaders  
